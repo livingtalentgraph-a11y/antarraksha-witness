@@ -28,5 +28,15 @@
     "anchor_payload_hash_sha256": "25b7c8f66a4940ad7255068a2498430af3f6dbfce0274d3517f39e5e5980b158",
     "ed25519_signature_b64": "jfPkE1WPUW8Y3gVeo9e1Fcun5qx0ZQyzTMSNivfBZKTubgTjWoXazuUXyxesa9fJgRkDzuQnudjvJvi77N57CA==",
     "signing_kid": "2026-Q1"
+  },
+  {
+    "anchor_version": "1.0.0",
+    "last_provenance_record_hash": "a519217b5b69ca56ed4b5447a2fe69e9e9b165e81337bc915fbd52266c789456",
+    "merkle_root": "43a9021bc293a721065dd9a7b73666b4c5eb8a60d6a7b1fabf89fe06e94c7756",
+    "timestamp_utc": "2026-12-04T17:32:02.981Z",
+    "total_certifications": 3,
+    "anchor_payload_hash_sha256": "638e78fa5bbcc63f7002297b32059f87e2dfc59378fcdb93d73a0c53aa6238cf",
+    "ed25519_signature_b64": "KBE+pTepisETjP1EhviKNmS+gjTdhAJXwX3Xosj1spso+bv50v8xjOsrtvDrW/8eHSJWdNx2Sfg9y7lZ5zllBw==",
+    "signing_kid": "2026-Q1"
   }
 ]
