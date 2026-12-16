@@ -1,0 +1,12 @@
+[
+  {
+    "anchor_version": "1.0.0",
+    "last_provenance_record_hash": "a519217b5b69ca56ed4b5447a2fe69e9e9b165e81337bc915fbd52266c789456",
+    "merkle_root": "43a9021bc293a721065dd9a7b73666b4c5eb8a60d6a7b1fabf89fe06e94c7756",
+    "timestamp_utc": "2026-12-16T04:04:28.802Z",
+    "total_certifications": 3,
+    "anchor_payload_hash_sha256": "417d3f045c7fa83f61b160f6d9155555379cc41625c57b1e29c36a857778a4a7",
+    "ed25519_signature_b64": "zljTqg+lxK1hBC8qIlzAUDtb2oI58YVb+EY65JQsUw3RWLMCE44AM2ZBl1JD9td67p9p7qvsAJ75QJivinKTDg==",
+    "signing_kid": "2026-Q1"
+  }
+]
